@@ -1,0 +1,22 @@
+# Dependency directories (Will completely ignore the heavy node files)
+frontend/node_modules/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+backend/instance/
+.venv/
+venv/
+env/
+
+# OS metadata junk files
+.DS_Store
+._*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local environment secret keys (just in case they are added later)
+.env
+.env.local

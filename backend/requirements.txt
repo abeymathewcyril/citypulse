@@ -1,0 +1,9 @@
+Flask
+Flask-SocketIO
+Flask-Cors
+Flask-SQLAlchemy
+SQLAlchemy
+numpy
+librosa
+python-socketio
+eventlet
